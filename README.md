@@ -58,6 +58,7 @@ Tutorials
 
 1. [Text classification guide from Google](https://developers.google.com/machine-learning/guides/text-classification/)
 1. [Deep Learning for NLP with PyTorch](https://pytorch.org/tutorials/beginner/deep_learning_nlp_tutorial.html)
+1. [Transformers from scratch to production](https://modelsofmind.com/teaching/transformers-from-scratch/) A free course that builds a translator in PyTorch, with a notebook for every lesson.
 
 Talks
 ----
